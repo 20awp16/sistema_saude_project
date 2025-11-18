@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Listar Registros · Sistema de Saúde{% endblock %}
+
+{% block content %}
+<section class="section">
+    <div class="card">
+        <h1 class="card-title">Consultar registros de um paciente</h1>
+        <p class="card-subtitle">
+            Digite o nome exatamente como foi cadastrado para visualizar o histórico.
+        </p>
+
+        <form method="POST" class="form-inline">
+            <input type="text" name="nome_busca" placeholder="Nome do paciente" value="{{ nome_busca }}">
+            <button type="submit" class="btn btn-secondary">Buscar</button>
+        </form>
+
+        {% if registros %}
+            <div class="registros-list">
+                {% for r in registros %}
+                    <div class="registro-card">
+                        <div class="registro-header">
+                            <span class="registro-data">📅 {{ r.data }}</span>
+                            <span class="registro-nome">{{ r.nome }}</span>
+                        </div>
+                        <div class="registro-body">
+                            <p><strong>Pressão:</strong> {{ r.pressao_sistolica }}/{{ r.pressao_diastolica }} mmHg</p>
+                            <p><strong>Glicemia:</strong> {{ r.glicemia }} mg/dL</p>
+                            <p><strong>Peso:</strong> {{ r.peso }} kg</p>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            {% if nome_busca %}
+                <p class="empty-state">Nenhum registro encontrado para <strong>{{ nome_busca }}</strong>.</p>
+            {% endif %}
+        {% endif %}
+    </div>
+</section>
+{% endblock %}

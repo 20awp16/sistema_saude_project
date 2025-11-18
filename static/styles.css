@@ -1,0 +1,213 @@
+/* ----------------------------- */
+/* ESTILO GERAL E FUNDO MODERNO */
+/* ----------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f1b40, #1f4daa, #64a4ff);
+    background-size: cover;
+    min-height: 100vh;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ----------------------------- */
+/* NAVBAR BONITA */
+/* ----------------------------- */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: .5px;
+    color: #ffffff;
+}
+
+.nav-links a {
+    margin-left: 20px;
+    color: #e8f1ff;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: .2s;
+}
+
+.nav-links a:hover {
+    background: rgba(255, 255, 255, 0.18);
+}
+
+/* ----------------------------- */
+/* CONTAINER CENTRAL */
+/* ----------------------------- */
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    margin: 40px auto;
+}
+
+/* ----------------------------- */
+/* CARD DE FORMULÁRIO */
+/* ----------------------------- */
+
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 18px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .3);
+    color: #fff;
+}
+
+.card-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.card-subtitle {
+    font-size: 1rem;
+    opacity: .85;
+    margin-bottom: 20px;
+}
+
+/* ----------------------------- */
+/* FORMULÁRIO EM GRID */
+/* ----------------------------- */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+.form-group label {
+    margin-bottom: 4px;
+    font-weight: 600;
+    font-size: .95rem;
+}
+
+.form-group input {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, .85);
+    color: #000;
+    transition: .2s;
+}
+
+.form-group input:focus {
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, .6);
+}
+
+/* BOTÃO PRINCIPAL */
+
+.btn {
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+    transition: .2s;
+    margin-top: 12px;
+}
+
+.btn-primary {
+    background: #00d2ff;
+    background: linear-gradient(135deg, #00b4ff, #006eff);
+    color: white;
+}
+
+.btn-primary:hover {
+    filter: brightness(1.12);
+    transform: translateY(-2px);
+}
+
+/* ----------------------------- */
+/* LISTAGEM DE REGISTROS */
+/* ----------------------------- */
+
+.registros-list {
+    margin-top: 20px;
+}
+
+.registro-card {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 16px;
+    border-radius: 14px;
+    margin-bottom: 12px;
+    border-left: 4px solid #00c3ff;
+    backdrop-filter: blur(15px);
+}
+
+.registro-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+
+.registro-data {
+    font-size: 0.9rem;
+    opacity: .8;
+}
+
+.registro-nome {
+    font-weight: 600;
+}
+
+.registro-body p {
+    opacity: .9;
+}
+
+/* ----------------------------- */
+/* MENSAGENS DE AVISO */
+/* ----------------------------- */
+
+.flash-area {
+    margin-bottom: 18px;
+}
+
+.flash {
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.flash-erro {
+    background: #ff4d4d;
+}
+
+.flash-sucesso {
+    background: #00c853;
+}
+
+/* Rodapé */
+.footer {
+    text-align: center;
+    padding: 20px 0 40px;
+    color: #dbe2ff;
+    font-size: 0.9rem;
+}
